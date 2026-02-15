@@ -1,0 +1,25 @@
+<IntercambioTarjeta>
+  <SistemaOrigen>
+    <Nombre>SistemaBancos</Nombre>
+    <Localizacion>Guatemala</Localizacion>
+  </SistemaOrigen>
+
+  <SistemaDestino>
+    <Nombre>SistemaPagos</Nombre>
+    <Localizacion>Costa Rica</Localizacion>
+  </SistemaDestino>
+
+  <Cliente>
+    <IdCliente>CLI-0005</IdCliente>
+    <NombreCompleto>Juan Perez</NombreCompleto>
+  </Cliente>
+
+  <Tarjeta>
+    <NumeroTarjeta>4111111111111111</NumeroTarjeta>
+    <FechaExpiracion>12/28</FechaExpiracion>
+    <Tipo>Credito</Tipo>
+    <Marca>Visa</Marca>
+  </Tarjeta>
+
+  <FechaTransaccion>2026-02-15</FechaTransaccion>
+</IntercambioTarjeta>

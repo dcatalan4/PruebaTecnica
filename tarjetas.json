@@ -1,0 +1,21 @@
+{
+  "sistemaOrigen": {
+    "nombre": "SistemaBancos",
+    "localizacion": "Guatemala"
+  },
+  "sistemaDestino": {
+    "nombre": "SistemaPagos",
+    "localizacion": "Costa Rica"
+  },
+  "cliente": {
+    "idCliente": "0005",
+    "nombreCompleto": "Juan Perez"
+  },
+  "tarjeta": {
+    "numeroTarjeta": "4111111111111111",
+    "fechaExpiracion": "12/28",
+    "tipo": "Credito",
+    "marca": "Visa"
+  },
+  "fechaTransaccion": "2026-02-15"
+}
